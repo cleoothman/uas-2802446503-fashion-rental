@@ -39,19 +39,22 @@ Alternatively, place the downloaded file in `data/raw/`.
 ## Key Questions
 1. Descriptive: Which clothing categories have the highest
    proportion of low ratings within each rental occasion?
-2. Predictive: Given the rental occasion, clothing category,
-   and an item's previous rating history, what is the probability
-   that a subsequent customer review will receive a low rating?
+2. Predictive: Given the rental occasion and clothing category,
+   what is the probability that a customer review will receive
+   a low rating?
 3. Prescriptive: Under limited review capacity, which rental
    occasion–category combinations should the catalog team
    prioritize to cover the most low-rating cases?
 
 ## Current Progress
-- Dataset loaded and profiled.
-- Initial cleaning completed and processed data saved.
-- Descriptive, predictive, and prescriptive analyses are planned.
+- Dataset profiled and cleaned; 192,264 records retained.
+- Descriptive analysis completed with segment comparisons and annual trends.
+- Logistic regression evaluated against a dummy baseline.
+- Review-priority simulation completed under a five-group capacity.
+- Interactive dashboard published through GitHub Pages.
+- Final report and presentation preparation remain in progress.
 
-A low rating is provisionally defined as a rating of 6 or below.
+A low rating is defined as a rating of 6 or below.
 
 ## Dashboard
 [Open the interactive dashboard](https://cleoothman.github.io/uas-2802446503-fashion-rental/dashboard/dashboard.html)
