@@ -24,6 +24,18 @@ under limited team capacity.
 - License: CC BY 4.0, as listed on the dataset author's Kaggle page.
 - License reference: https://www.kaggle.com/datasets/rmisra/clothing-fit-dataset-for-size-recommendation
 
+### Dataset Access
+The repository includes 100 original records in
+`data/raw/rent_the_runway_sample.json` for inspection only.
+
+All analyses use the complete dataset of 192,544 records.
+
+Download the full dataset:
+https://mcauleylab.ucsd.edu/public_datasets/data/renttherunway/renttherunway_final_data.json.gz
+
+The notebook downloads the full dataset automatically if it is absent.
+Alternatively, place the downloaded file in `data/raw/`.
+
 ## Key Questions
 1. Descriptive: Which clothing categories have the highest
    proportion of low ratings within each rental occasion?
