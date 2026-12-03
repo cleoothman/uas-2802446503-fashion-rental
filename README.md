@@ -45,7 +45,12 @@ under limited team capacity.
 A low rating is provisionally defined as a rating of 6 or below.
 
 ### Dashboard
-In development. Access details will be added when available.
+[Open the interactive dashboard](https://cleoothman.github.io/uas-2802446503-fashion-rental/dashboard/dashboard.html)
+
+The dashboard includes Overview and Deep Dive pages with interactive
+filters, historical feedback patterns, model estimates, and review priorities.
+
+HTML file: [dashboard/dashboard.html](dashboard/dashboard.html)
 
 ### Running the Notebook
 The notebook currently runs in Google Colab with source data
