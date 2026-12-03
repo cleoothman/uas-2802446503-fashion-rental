@@ -7,14 +7,14 @@
 - Class: LA18
 - Course: Enterprise Analytics (ISYS6933003)
 
-### Project Overview
+## Project Overview
 This project analyzes historical Rent the Runway customer feedback
 to help a catalog management team prioritize rental occasion–category
 combinations for review. It combines descriptive analysis,
 low-rating prediction, and a simulation of review prioritization
 under limited team capacity.
 
-### Dataset
+## Dataset
 - Dataset: Rent the Runway, part of the Clothing Fit Dataset
   for Size Recommendation.
 - Authors: Rishabh Misra, Mengting Wan, and Julian McAuley.
@@ -24,7 +24,7 @@ under limited team capacity.
 - License: CC BY 4.0, as listed on the dataset author's Kaggle page.
 - License reference: https://www.kaggle.com/datasets/rmisra/clothing-fit-dataset-for-size-recommendation
 
-### Key Questions
+## Key Questions
 1. Descriptive: Which clothing categories have the highest
    proportion of low ratings within each rental occasion?
 2. Predictive: Given the rental occasion, clothing category,
@@ -34,14 +34,14 @@ under limited team capacity.
    occasion–category combinations should the catalog team
    prioritize to cover the most low-rating cases?
 
-### Current Progress
+## Current Progress
 - Dataset loaded and profiled.
 - Initial cleaning completed and processed data saved.
 - Descriptive, predictive, and prescriptive analyses are planned.
 
 A low rating is provisionally defined as a rating of 6 or below.
 
-### Dashboard
+## Dashboard
 [Open the interactive dashboard](https://cleoothman.github.io/uas-2802446503-fashion-rental/dashboard/dashboard.html)
 
 The dashboard includes Overview and Deep Dive pages with interactive
@@ -49,10 +49,32 @@ filters, historical feedback patterns, model estimates, and review priorities.
 
 HTML file: [dashboard/dashboard.html](dashboard/dashboard.html)
 
-### Running the Notebook
-The notebook currently runs in Google Colab with source data
-stored in Google Drive. The notebook, dependencies, and complete
-reproduction instructions will be added as the project develops.
+## Running the Notebook
+### Google Colab
+
+1. Open `notebook/2802446503_analysis.ipynb` in Google Colab.
+2. Restart the session, then select Run all.
+3. The setup cell obtains the public repository files.
+4. If the complete raw dataset is absent, the ingestion cell downloads
+   it from the research source.
+5. Run through Step 5 to generate `dashboard/dashboard.html`.
+
+No personal Google Drive path is required. Internet access is needed
+to obtain the repository and dataset. Colab session files are temporary;
+save the notebook and download generated files before ending the session.
+
+### Local Python / Jupyter
+
+1. Clone or download the complete repository.
+2. Install the dependencies:
+
+   python -m pip install -r requirements.txt
+
+3. Open `notebook/2802446503_analysis.ipynb`.
+4. Restart the kernel and run all cells.
+
+Processed outputs are saved in `data/processed/`, the pipeline diagram
+in `pipeline/`, and the standalone dashboard in `dashboard/`.
 
 ### AI Use Disclosure
 ChatGPT has been used to help plan the analysis, draft and explain
